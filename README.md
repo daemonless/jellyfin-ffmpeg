@@ -20,12 +20,6 @@ tonemapx / libplacebo filters) on FreeBSD. `latest` / `8` is the 8.x line
 | **Source** | [https://github.com/jellyfin/jellyfin-ffmpeg](https://github.com/jellyfin/jellyfin-ffmpeg) |
 | **Website** | [https://jellyfin.org/](https://jellyfin.org/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `8` / `8-pkg-latest` / `latest` | **FreeBSD Package**. 8.x line, official `jellyfin-ffmpeg` pkg (latest branch). | Most users — recommended. |
-| `7` / `7-pkg-latest` | **FreeBSD Package**. 7.x line, official `jellyfin-ffmpeg7` pkg (latest branch). | Alternative build. |
-
 ## Deployment
 
 ### Podman CLI
@@ -46,6 +40,12 @@ Check the build:
 | Path | Description |
 |------|-------------|
 | `/work` |  |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `8` / `8-pkg-latest` / `latest` | **FreeBSD Package**. 8.x line, official `jellyfin-ffmpeg` pkg (latest branch). | Most users — recommended. |
+| `7` / `7-pkg-latest` | **FreeBSD Package**. 7.x line, official `jellyfin-ffmpeg7` pkg (latest branch). | Alternative build. |
 
 **Architectures:** amd64, aarch64
 **User:** `root` — the service process stays root by design, not dropped to `bsd`
